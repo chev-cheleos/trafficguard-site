@@ -460,6 +460,11 @@
   to Albatros Solutions or to any third party. Every URL present anywhere in the bundle is
   an Apple certificate-authority, OCSP, or CRL endpoint placed there by code signing, and
   is used by macOS rather than by TrafficGuard.</p>
+  <p><strong>Speed test (from version 1.0.3).</strong> When you start a speed test, and only
+  then, TrafficGuard downloads and uploads random data to and from
+  <code>mensura.cdn-apple.com</code>, a server of Apple. Apple sees your IP
+  address, as any server you connect to does. Nothing about your traffic, applications or
+  settings is sent. The results stay on your Mac, where you can delete them.</p>
   <p><strong>Purchases: StoreKit, to Apple.</strong> TrafficGuard Pro is a non-consumable
   in-app purchase sold through Apple&rsquo;s StoreKit&nbsp;2. When you buy it, restore it,
   or when the app checks your entitlement, StoreKit connects to Apple over the
